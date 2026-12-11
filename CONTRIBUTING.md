@@ -23,7 +23,7 @@ git sparse-checkout set --no-cone '/*' '!data/'
 ## Setting up and running the tests
 
 ```bash
-pip install -r requirements.txt
+pip install -e ".[test]"
 python -m pytest -q
 ```
 
