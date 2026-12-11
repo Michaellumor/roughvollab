@@ -10661,6 +10661,83 @@ neighbourhood; documented seeds; one-command reproduction of every figure.
     `CONTRIBUTING.md`, `CITATION.cff`, the ROADMAP's P5 paragraph or anything
     under `docs/`.
   - Drafted with AI assistance; every decision confirmed by the author.
+- **D120** *(2026-12-11)* **D119's commit, merge and deletion declared; PRs
+  #282, #284 and #286 recorded.**
+  - **Summary.** On the author's word ("write the decision-log entry for #282,
+    #284 and #286", 11 December 2026) this entry declares D119's commit, push
+    and PR, its merge and the deletion of its branch, and records three pull
+    requests merged since, each from an issue, through a branch, a hold and the
+    author's "Commit Go": #282 (a documentation fix to P3 and the README, from
+    issue #281), #284 (`paper/paper.md` brought up to date, from issue #283) and
+    #286 (packaging, the licence file, and the paper's date and use-of-AI
+    statement, from issue #285). Nothing was run for P5, no file under `output/`
+    changed, and no verdict, value or reading of any entry is touched. Only
+    `ROADMAP.md` changes.
+  - **D119's commit, merge and deletion, declared.** On the author's "Commit
+    Go", Claude Code committed `5bb6542` at 20:03:24 UTC on 11 November (parent
+    `e9e9299`; `ROADMAP.md` and `README.md` staged by name) with the message the
+    author had approved, a single line with no trailer; pushed it, setting the
+    upstream; and opened PR #280, closing no issue. The app's PR tools would not
+    bind it, so its checks were read once, at 20:03:50, both running. The author
+    merged PR #280 at 21:21:45 on 11 November as `38679e3`, and the checks on
+    the merge passed. On the author's word Claude Code deleted the branch
+    `docs/p5-d119-declared` on 12 November, locally at 06:12:01 and on GitHub at
+    06:12:05, in two commands.
+  - **PR #282, from issue #281 (21 November).** A documentation fix found while
+    reading P3 and the README against P3's own figures and the publisher's
+    records: P3's text on how identifiability varies with vol-of-vol was brought
+    into line with its Fig. 2; the abstract's sentence grouping the S&P 500's
+    calibrated η with the crypto assets' was corrected; wording that called a
+    positive bias in Ĥ an over-estimate of roughness was reversed; the README's
+    range of biases was corrected; and the DOI of Cont and Das (2024), which did
+    not resolve, was replaced by the one Crossref gives, in `paper/paper.bib`
+    and `CITATION.cff`. Committed as `8f89b2e` (parent `38679e3`; 5 files, 41
+    lines added and 18 removed) and merged by the author at 20:40:56 as
+    `756ec7d`, issue #281 closing through the PR; the checks on the PR and on
+    the merge passed. The branch was deleted on the author's word at 21:06:41
+    locally and 21:06:48 on GitHub. Earlier entries of this log that use the
+    inverted wording keep it, as the log is append-only.
+  - **PR #284, from issue #283 (28 November).** `paper/paper.md` was brought up
+    to date: the simulation engine and the characteristic-function pricer are
+    now kept apart, as the code has them; the test count, the log's range and P4
+    and P5 were updated; the sections now follow a current software-paper
+    format, including a statement of the use of generative AI; the claim that
+    every decision in this log carries a prediction was softened to match the
+    log, in the paper, `CITATION.cff` and `CONTRIBUTING.md`; DOIs were corrected
+    or added and checked against the registration records; and the engine
+    explorer's opening line was matched. Committed as `a7d7612` (parent
+    `756ec7d`; 6 files, 307 lines added and 28 removed) and merged by the author
+    at 11:24:02 as `8a9cedc`, issue #283 closing through the PR. The branch was
+    deleted on the author's word at 11:57:13 locally and 11:57:27 on GitHub.
+  - **PR #286, from issue #285 (11 December).** `pyproject.toml` was added, so
+    the library installs with `pip` (its 34 top-level library modules; the tests
+    and one-off scripts are not installed), with optional extras for the tests
+    and for the two PyTorch leaves; CI now installs the package before running
+    the suite. `LICENSE` is now the plain MIT text, the note on theoretical
+    content moving to the README's Licence section, which already stated its
+    substance; GitHub's licence detection, which had reported `NOASSERTION`, now
+    reports MIT. The README and `CONTRIBUTING.md` give the new install command.
+    In `paper/paper.md` the date was updated, and the statement on the use of
+    generative AI, which had named Claude Code as the only AI tool, now names
+    both tools used, Claude Code and Claude chats on claude.ai, with what this
+    log records of the chats. Before the commit, in a fresh environment, all 34
+    modules imported from the installed copy and the full suite gave 367 passed
+    and 11 skipped. Committed as `be0839b` (parent `8a9cedc`; 6 files, 83 lines
+    added and 24 removed) and merged by the author at 22:31:10 as `89c0adf`,
+    issue #285 closing through the PR; the checks on the PR and the five on the
+    merge passed. The branch was deleted on the author's word at 22:55:23
+    locally and 22:55:29 on GitHub. The commit command carried an option that
+    would have bypassed git hooks; the repository has none, so nothing was
+    skipped.
+  - **Not done.** The author's local checkout of `main` was not moved; that is
+    the author's to decide. P1's posting on SSRN (abstract 7683991) is not yet
+    linked from the README's list of papers.
+  - **Who did what.** The author gave the word for each commit, merged PRs #280,
+    #282, #284 and #286, gave the word for each branch's deletion, and asked for
+    this entry. The issues, edits, commits, pushes, PRs, reads and deletions,
+    and this entry, were Claude Code's, on Claude Opus 5.5 (`claude-opus-5-5`).
+    Nobody independent has read this wording.
+  - Drafted with AI assistance; every decision confirmed by the author.
 ---
 
 ## Publication seeds
