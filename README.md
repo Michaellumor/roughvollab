@@ -124,7 +124,7 @@ foundations to graduate stochastic analysis — with current build status:
 ```bash
 git clone https://github.com/Michaellumor/roughvollab.git
 cd roughvollab
-pip install -r requirements.txt
+pip install -e ".[test]"   # the library, its core dependencies and pytest
 python -m pytest -q        # 2 skips on a core install — the Layer-3 deep-hedging tests need torch
 ```
 
@@ -138,7 +138,7 @@ t, S, V = rough_bergomi_paths(n=500, H=0.10, n_paths=2000, rng=np.random.default
 print(S.shape, V[:, -1].mean())   # 2000 rough Bergomi paths; E[V_T] ≈ ξ₀ = 0.04
 ```
 
-> `pip install roughvollab` via PyPI coming once the core modules are stable.
+> RoughVolLab is not yet on PyPI; install it from the repository as above (`pip install .` for the library alone). The optional extras `.[layer3]` and `.[p5]` add PyTorch for the deep-hedging layer and the P5 calibrators; the exact versions the P5 runs used are pinned in `requirements-p5.txt`.
 
 ---
 
@@ -433,6 +433,7 @@ MIT — see [`LICENSE`](LICENSE) for full terms.
 Code is free to use, modify, and distribute with attribution.
 Theoretical results (proofs, theorems) accompanying published papers
 remain under standard academic copyright until journal assignment.
+Reproduction of unpublished proof content requires the author's written permission.
 
 ---
 

@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roughvollab"
+version = "0.4.0.dev0"
+description = "A verification-first Python laboratory for rough stochastic volatility"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Michael Lumor" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+]
+keywords = ["rough volatility", "stochastic volatility", "Monte Carlo", "calibration", "quantitative finance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+# Layer 3 (deep hedging) and the P5 calibrators need torch; the core does not.
+# The exact versions the P5 runs used are pinned in requirements-p5.txt.
+layer3 = ["torch>=2.12"]
+p5 = ["torch>=2.12"]
+
+[project.urls]
+Homepage = "https://roughvollab.com"
+Repository = "https://github.com/Michaellumor/roughvollab"
+Issues = "https://github.com/Michaellumor/roughvollab/issues"
+
+[tool.setuptools]
+# The library is a set of top-level modules; one-off scripts, gate scripts and tests are not installed.
+py-modules = [
+    "roughvol_core",
+    "layer1_rough_vol",
+    "layer1b_mlmc_asian",
+    "layer1b_kappa1",
+    "layer1c_roughness_audit",
+    "kline_verifier",
+    "rv_series",
+    "estimate_h",
+    "interpret_h",
+    "identifiability_map",
+    "execution_alpha",
+    "layer3_deep_hedging",
+    "rough_heston",
+    "rough_heston_cf",
+    "rough_heston_lifted",
+    "rh_beta_gate",
+    "rough_kernel_soe",
+    "layer4_convergence",
+    "layer4_lifted_alpha",
+    "layer4_smile_gate",
+    "layer4_calibrate",
+    "layer4_calibrate_surface",
+    "binance_data",
+    "deribit_surface",
+    "equity_data",
+    "calibrate_btc",
+    "p5_g0_pilot",
+    "p5_g0_main",
+    "p5_g1_emulator",
+    "p5_g2_reference",
+    "p5_stage2",
+    "p5_g3_calibrators",
+    "p5_v3_study",
+    "p5_v3_transcription",
+]
